@@ -1,11 +1,16 @@
 ## OpenLayers 3 Methodology Lab
 _A work area for discovering and documenting [openlayer](http://openlayers.com) functionality._
 
-Present lab work includes:
-+ simplifying geometries
-+ compressing geometries
-+ adding multiple styles to a single feature
-+ converting ESRI styles to ol3 style
+Present labs:
++ [polyline-encode](https://rawgit.com/ca0v/ol3-lab/master/rawgit.html?run=ux/polyline-encoder)
+    + simplifying geometries
+    + compressing geometries
++ [ags-symbols](https://rawgit.com/ca0v/ol3-lab/master/rawgit.html?run=ux/ags-symbols)
+    + converting ESRI styles to ol3 style
++ [style-lab](https://rawgit.com/ca0v/ol3-lab/master/rawgit.html?run=ux/style-lab)
+    + adding multiple styles to a feature
+
+Labs with no runner:
 + consuming mapquest REST API
 + consuming AGS REST API
 
