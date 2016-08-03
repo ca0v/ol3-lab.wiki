@@ -23,4 +23,11 @@ Future areas may include:
 + integrating external libraries with ol3
     + proj4
     + google streetview
+    + ol3-geocoder
     + ol3-popup, ol3-panzoom, ol3-layerswitcher
++ additional libraries to build/find
+    + ol3-measure
+    + ol3-print (probably requires a proxy)
+    + ol3-paint (markup the map)
+    + ol3-edit (add features to the map)
+    + ol3-query (query against endpoints, similar to ol3-geocoder but with multiple fields)
