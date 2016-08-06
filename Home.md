@@ -1,13 +1,13 @@
 ## OpenLayers 3 Methodology Lab
 _A work area for discovering and documenting [openlayer](http://openlayers.com) functionality._
 
-Present labs:
-+ [polyline-encode](https://rawgit.com/ca0v/ol3-lab/master/rawgit.html?run=ux/polyline-encoder)
+[All Labs](https://rawgit.com/ca0v/ol3-lab/master/rawgit.html?run=labs/index):
++ polyline-encode
     + simplifying geometries
     + compressing geometries
-+ [ags-symbols](https://rawgit.com/ca0v/ol3-lab/master/rawgit.html?run=ux/ags-symbols)
++ ags-symbols
     + converting ESRI styles to ol3 style
-+ [style-lab](https://rawgit.com/ca0v/ol3-lab/master/rawgit.html?run=ux/style-lab)
++ style-lab
     + adding multiple styles to a feature
 
 Labs with no runner:
